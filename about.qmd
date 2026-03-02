@@ -6,10 +6,10 @@ about:
   links:
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com
+      href: https://www.linkedin.com/in/vishal-srivastava-1954aa1aa/
     - icon: github
       text: GitHub
-      href: https://github.com
+      href: https://github.com/vishalsrivastava1
 ---
 
 Aspiring Analytics professional with a strong foundation in data-driven decision-making and problem-solving. Experienced in managing operations, maintenance, and team coordination, with hands-on exposure to Python, SQL, data analysis, and machine learning. Passionate about turning data into actionable insights and eager to contribute to impactful analytics projects. Currently pursuing my MS in Business Analytics at UC Irvine, I am excited to apply my skills and knowledge to real-world challenges in the field of analytics.
