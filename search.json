@@ -4,7 +4,14 @@
     "href": "about.html",
     "title": "About Me",
     "section": "",
-    "text": "Replace this text with a short bio about yourself. What are you studying? What are you interested in? What do you want to work on?"
+    "text": "Aspiring Analytics professional with a strong foundation in data-driven decision-making and problem-solving. Experienced in managing operations, maintenance, and team coordination, with hands-on exposure to Python, SQL, data analysis, and machine learning. Passionate about turning data into actionable insights and eager to contribute to impactful analytics projects. Currently pursuing my MS in Business Analytics at UC Irvine, I am excited to apply my skills and knowledge to real-world challenges in the field of analytics."
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Posts",
+    "section": "",
+    "text": "This page automatically lists all posts placed in the posts/ folder.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMy first post\n\n\n\n\n\n\n\n\nMar 2, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -19,5 +26,19 @@
     "title": "Welcome!",
     "section": "Next Steps",
     "text": "Next Steps\n\nEdit about.qmd with your info\nCreate a project post in posts/\nPush to main and your site will auto-deploy"
+  },
+  {
+    "objectID": "my-first-project/index.html",
+    "href": "my-first-project/index.html",
+    "title": "Your Project Title",
+    "section": "",
+    "text": "This is a test example"
+  },
+  {
+    "objectID": "posts/2026-03-02-my-first-post.html",
+    "href": "posts/2026-03-02-my-first-post.html",
+    "title": "My first post",
+    "section": "",
+    "text": "Welcome to my blog! This is the first post."
   }
 ]
