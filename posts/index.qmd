@@ -1,0 +1,8 @@
+---
+title: "Posts"
+listing:
+  type: default
+  sort: date
+---
+
+This page automatically lists all posts placed in the `posts/` folder.
