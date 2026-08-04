@@ -1,0 +1,58 @@
+---
+title: "Retail Shelf Monitoring with YOLOv8"
+author: "Vishal Srivastava"
+date: 2026-04-15
+categories: [computer-vision, deep-learning, yolo, python]
+description: >
+  A computer vision system that detects products on retail shelves,
+  estimates occupancy, and flags restock needs — built on YOLOv8 and the
+  SKU110K dataset.
+---
+
+## The Problem
+
+Most stores still check shelves by eye. Someone walks the aisle looking for
+low stock, empty gaps, and stockout risk, and that doesn't scale or stay
+consistent across a chain. The question we took on: can a model look at a
+shelf photo and turn it into an inventory decision?
+
+## My Approach
+
+I was the model lead on a four-person team. I owned YOLOv8 training,
+evaluation, and the inference pipeline — the part that turns a raw shelf
+image into product detections a downstream analytics layer can score.
+
+We used a subset of the SKU110K dense retail dataset (a single `product`
+class), split into roughly 8,200 training images, 584 validation, and 2,920
+test — with 429,411 labeled product instances in the test set alone. I
+trained YOLOv8n on an RTX 3070, then built two evaluation paths: monitoring
+during training on the validation set, and an independent script that scored
+the held-out test set so our reported numbers weren't just the model
+grading its own homework.
+
+The detections feed an analytics layer (built by teammates) that estimates
+shelf occupancy from bounding-box coverage and applies a business rule:
+under 40% occupancy flags "restock required," 40–70% is "monitor," above 70%
+is "healthy." A Streamlit dashboard ties it together.
+
+## Key Findings
+
+- On the independent test set, the model held **88.8% precision, 82.1%
+  recall, and 88.2% mAP50** — and, importantly, those numbers barely moved
+  from the validation set (85.6% mAP50), which told us it was generalizing
+  rather than overfitting the training split.
+- mAP50-95 sat at **52.8%**, the honest ceiling: the model is reliable at
+  finding products but less precise on tight bounding-box overlap, which
+  matters for dense shelves where items touch.
+
+## Reflections
+
+The most useful discipline here was keeping validation and test evaluation
+as separate scripts. In dense object detection it's easy to report a number
+that looks great because it leaked from training. Building the independent
+test path first meant every metric above is one I'd defend to a skeptic. The
+honest limitation is real too: SKU110K has one product class, so this
+detects *that there's a product*, not which brand — SKU-level classification
+would be the next build.
+
+[View on GitHub](https://github.com/vishalsrivastava1/retail-shelf-monitoring){.btn .btn-outline-secondary}

@@ -1,8 +1,13 @@
 ---
-title: "Posts"
+title: "Projects"
 listing:
   type: default
-  sort: date
+  sort: "date desc"
+  fields: [date, title, description, categories]
+  categories: true
+page-layout: full
 ---
 
-This page automatically lists all posts placed in the `posts/` folder.
+Write-ups on the analytics and ML projects I've built, from an award-winning
+capstone with Hyundai Capital America to smaller solo projects out of
+coursework.

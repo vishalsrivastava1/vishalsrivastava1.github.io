@@ -1,0 +1,82 @@
+---
+title: "ZotLogic: Agentic AI for Fleet Allocation"
+author: "Vishal Srivastava"
+date: 2026-06-02
+categories: [capstone, agentic-ai, optimization, aws]
+description: >
+  A capstone with Hyundai Capital America — an agentic AI decision system for
+  Fleet-as-a-Service dealer assignment, built on AWS Bedrock with an ILP
+  optimization engine underneath. Won Best Capstone Project.
+---
+
+## The Problem
+
+Hyundai Capital America runs a Fleet-as-a-Service program that has to route
+vehicles to dealers every week. Demand shifts across the dealer network,
+utilization and tax exposure both matter, and cross-dealer tradeoffs get
+missed when the process runs on manual rules. HCA needed a repeatable
+allocation workflow that could recommend one destination per vehicle while
+balancing dealer demand, utilization, distance, tax exposure, and
+transportation cost, and that kept a human operator in control of the final
+call.
+
+## My Approach
+
+I worked on this as part of a five-person MSBA capstone team (ZotLogic),
+under a 298B capstone course with HCA as the client. My role was validation,
+benchmarking, and evaluation, not system architecture. The system itself
+paired an optimization engine with an agentic AI advisor built on AWS
+Bedrock, using Claude as the natural-language layer that explains
+recommendations, runs what-if checks, and drafts constraint changes for
+operator approval, without ever taking the decision away from the operator.
+
+My job was to make sure the optimizer's numbers actually meant something.
+That meant testing three allocation methods head-to-head:
+
+- **Greedy** — each vehicle goes to the nearest dealer with room
+- **Additive ILP** — every vehicle-dealer pair scored on utilization, rental
+  status, distance, and tax, solved as a full mathematical optimization
+- **Bucket ILP** — dealers sorted into size tiers first, then vehicles
+  matched to the largest tier with room
+
+I ran all three against 100 benchmark batches of 50 vehicles each (5,000
+vehicles per method) and compared them on destination utilization and tax
+exposure, then worked with the team to validate the modeling assumptions
+against HCA's actual constraints across biweekly client checkpoints.
+
+Beyond the benchmarks, I tested the human-in-the-loop application end to end
+— the FastAPI backend and the AWS Bedrock agent layer — verifying that the
+model outputs held up against HCA's business requirements and flagging
+issues before handoff. In the biweekly sponsor reviews I helped validate
+assumptions and clarify requirements, and the work shipped as a
+handoff-ready package of the application, validation outputs, and
+configuration files.
+
+## Key Findings
+
+- The **Additive ILP** method pushed average destination utilization to
+  **82.6–83%**, versus **67.1%** for the Greedy baseline — a meaningful jump
+  in how efficiently the fleet gets placed.
+- It also cut annual tax exposure by roughly **$5.6K–$5.8K per 50-vehicle
+  batch** compared to Greedy.
+- The tradeoff was distance: Greedy drives fewer total miles because it
+  always picks the nearest dealer. The optimizer accepts some extra distance
+  in exchange for better utilization and lower tax exposure, and that
+  tradeoff was one of the things we had to make explicit to HCA rather than
+  bury in a single score.
+- Bucket ILP performed close to Additive ILP on utilization (83%) with
+  slightly less tax savings (45% vs. 47% relative to Greedy), which mattered
+  for the team's discussion of interpretability vs. raw performance.
+
+## Reflections
+
+The technical build (the Bedrock agent, the ILP formulation, the dashboard)
+was a team effort led by teammates with the systems background for it. What
+I took ownership of was making sure the headline numbers could survive
+scrutiny: running the benchmarks, checking the assumptions behind the
+scoring weights, and being the person in the room who could answer "how do
+we know this is actually better" with data instead of a demo.
+
+The project shipped as a 17-item handover bundle for HCA, including
+deployment docs, benchmark scripts, and the raw CSV evidence behind every
+number above, and the team won **Best Capstone Project** for the cohort.

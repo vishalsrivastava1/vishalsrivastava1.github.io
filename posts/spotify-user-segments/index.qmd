@@ -1,0 +1,52 @@
+---
+title: "Understanding Spotify User Segments"
+author: "Vishal Srivastava"
+date: 2025-12-01
+categories: [analysis, python, clustering, sql]
+description: >
+  Clustering Spotify user behavior into segments to explain retention and
+  engagement patterns from raw, messy interaction data.
+---
+
+## The Problem
+
+Spotify's user behavior data comes in nested, multi-entry form — a single
+user can generate dozens of listening events across sessions, devices, and
+content types. Before any segmentation is possible, that data has to be
+flattened into something a clustering model can actually use, and someone
+has to decide what "engagement" and "retention" mean well enough to explain
+them to a non-technical audience.
+
+## My Approach
+
+I engineered a data pipeline in Python to clean and transform the
+behavioral dataset, using row explosion techniques to handle the
+multi-entry user interactions properly rather than collapsing them into
+lossy aggregates. From there I supported development of a K-Means
+clustering model and queried the structured datasets using SQL and Python
+to turn raw behavioral data into analysis-ready tables for segmentation.
+
+Visualization was a core part of communicating this to stakeholders who
+weren't going to read the clustering math: I built out Seaborn and
+Matplotlib visualizations specifically aimed at surfacing retention and
+engagement patterns in a way that was legible without a data science
+background.
+
+## Key Findings
+
+- The row-explosion approach preserved session-level detail that a naive
+  groupby would have flattened away, which changed which users looked like
+  "high engagement" versus which ones actually were.
+- K-Means on the cleaned, feature-engineered dataset produced segments with
+  clearly different retention and engagement profiles, visualized directly
+  for stakeholder review rather than left as raw cluster labels.
+
+## Reflections
+
+This project was as much a data engineering exercise as an analytics one —
+most of the actual insight depended on getting the transformation and
+row-handling right before the clustering step even started. That ordering
+(clean and structure first, model second, visualize for the audience third)
+is something I've carried into every project since.
+
+[View on GitHub](https://github.com/vishalsrivastava1/Spotify-User-Segments){.btn .btn-outline-secondary}

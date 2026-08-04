@@ -1,0 +1,56 @@
+---
+title: "Inside Sephora Reviews: What Drives a High Rating"
+author: "Vishal Srivastava"
+date: 2025-12-05
+categories: [analysis, eda, business-analytics, python]
+description: >
+  Analyzing ~1M Sephora skincare reviews to separate genuinely
+  high-performing products from ratings inflated by low review volume.
+---
+
+## The Problem
+
+Online reviews move purchases, but a 5-star average on a product with four
+reviews doesn't mean the same thing as a 4.6 on a product with ten thousand.
+Sephora needed to tell the difference: which products are genuinely
+high-performing, and how much of a high rating is just noise from thin review
+counts.
+
+## My Approach
+
+This was a five-person team project on the Kaggle Sephora dataset — 8,000+
+products and roughly a million customer reviews. My role was the exploratory
+and interpretation side: I ran the EDA, built the visualizations, engineered
+the review-based features the models used, and translated the model outputs
+into business recommendations.
+
+On the analysis side, I dug into rating distributions, class imbalance, and
+review-volume patterns — new vs. existing products, Sephora-exclusive lines,
+category breakdowns — to surface the biases that would otherwise quietly
+distort any model trained on this data. The features I engineered (average
+rating, review count, and related signals aggregated to the product level)
+fed the team's classification models (Logistic Regression and Random Forest,
+validated with 5-fold stratified cross-validation) predicting whether a
+product lands above a 4-star average.
+
+## Key Findings
+
+- **Review count was the strongest predictor of a stable high rating** —
+  more than price, category, or brand. That's the finding that reframes the
+  whole business question: rating *reliability* is a function of volume.
+- Products with very low review counts showed **inflated ratings** that
+  didn't hold up, which is exactly the noise Sephora needed to filter out.
+- A handful of brands (Caudalie, StriVectin, Dermalogica) and
+  hydration-focused skincare categories were consistently associated with
+  higher-rated products.
+
+## Reflections
+
+The recommendation that came out of this was almost the inverse of the naive
+read: instead of trusting the highest star averages, treat review volume as
+a trust signal and push review generation on thin-count products so their
+ratings mean something. Most of that insight came from the EDA stage, not the
+model — the visualizations of the review-volume bias did more to frame the
+problem than any single accuracy score.
+
+[View on GitHub](https://github.com/vishalsrivastava1/Sephora-Reviews-Driver){.btn .btn-outline-secondary}

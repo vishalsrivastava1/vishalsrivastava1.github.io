@@ -1,0 +1,49 @@
+---
+title: "Agentforce-Inspired Customer Support Triage Assistant"
+author: "Vishal Srivastava"
+date: 2026-05-01
+categories: [agentic-ai, streamlit, product, automation]
+description: >
+  A prototype support-triage workflow that classifies cases, recommends
+  knowledge articles, and flags escalations — modeled on Salesforce
+  Agentforce patterns.
+---
+
+## The Problem
+
+Support teams triage cases against a mix of intuition and static rules:
+what's urgent, what's routine, what needs to be escalated, and what
+knowledge article already answers the question. That process doesn't scale
+cleanly, and it's exactly the kind of workflow the Agentforce pattern
+(agent reads context, recommends an action, human decides) is built for.
+
+## My Approach
+
+I built a customer support automation prototype using Python, Streamlit,
+and rule-based logic to classify support cases, recommend knowledge
+articles, suggest next-best actions, and flag escalations. The design goal
+was to simulate real Salesforce/Agentforce use cases end to end: case
+summarization, priority scoring, knowledge retrieval, escalation routing,
+and a plain-language explanation of the business impact behind each
+recommendation.
+
+## Key Findings
+
+- Structuring the workflow around explicit stages (summarize, score,
+  retrieve, route, explain) made the prototype's decisions auditable —
+  every recommendation traced back to a specific stage instead of a black
+  box classification.
+- Prioritizing business-impact explanation as its own step, not an
+  afterthought, mattered more for usability than the classification
+  accuracy itself. A support agent trusts a recommendation faster when
+  they can see why it was made.
+
+## Reflections
+
+This was the project where I spent the most time thinking about the
+interface between an automated recommendation and a human who still has to
+own the decision, which is the same tension that showed up later in the
+ZotLogic capstone's operator-approval design. It's a pattern worth building
+for deliberately rather than bolting on at the end.
+
+[View on GitHub](https://github.com/vishalsrivastava1/agentforce-support-triage-assistant){.btn .btn-outline-secondary}

@@ -10,6 +10,15 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/vishalsrivastava1
+    - icon: envelope
+      text: Email
+      href: mailto:srivasv4@uci.edu
 ---
 
-Aspiring Analytics professional with a strong foundation in data-driven decision-making and problem-solving. Experienced in managing operations, maintenance, and team coordination, with hands-on exposure to Python, SQL, data analysis, and machine learning. Passionate about turning data into actionable insights and eager to contribute to impactful analytics projects. Currently pursuing my MS in Business Analytics at UC Irvine, I am excited to apply my skills and knowledge to real-world challenges in the field of analytics.
+I'm finishing my MS in Business Analytics at UC Irvine's Paul Merage School of Business, graduating August 2026 as a Merage Scholarship recipient. Before that, I ran operations and maintenance for large-scale infrastructure at Tata Steel UISL, after a mechanical engineering degree from BIT Mesra.
+
+Most recently I worked with Hyundai Capital America on a capstone project called ZotLogic: an agentic AI system for fleet allocation, built on AWS Bedrock with Claude as the reasoning agent. My part was validation, benchmarking three optimization approaches against each other and proving the numbers held up before anyone signed off on them. The team won Best Capstone Project for it.
+
+I like problems where the data is messy and the stakeholders don't agree yet on what "good" looks like. Outside the capstone I've built fraud detection models on Amazon reviews, segmented Spotify users, put together a retrieval-augmented pipeline over SEC filings, and shipped a support-triage prototype. Details on all of it are in the project write-ups.
+
+I'm looking for Data Scientist, Data Analyst, Business Analyst, and Product Manager roles. If any of this overlaps with what you're building, reach out.

@@ -1,0 +1,46 @@
+---
+title: "20 Newsgroups NLP Pipeline"
+author: "Vishal Srivastava"
+date: 2026-03-01
+categories: [nlp, classification, clustering, python]
+description: >
+  A modular NLP pipeline combining supervised classification and
+  LLM-labeled clustering for document classification and topic discovery.
+---
+
+## The Problem
+
+The 20 Newsgroups dataset is a classic benchmark, but the interesting
+question isn't just "can you classify these documents" — it's whether you
+can also discover the topic structure inside a category without hand
+labeling it, and whether classic ML and LLM-assisted labeling actually
+agree with each other.
+
+## My Approach
+
+I built a modular NLP pipeline on the dataset implementing TF-IDF and
+Sentence Transformer embeddings as parallel feature representations,
+supervised classifiers (Logistic Regression, SVM, Random Forest) for
+document classification, and K-Means clustering with LLM-based topic
+labeling for semantic topic discovery. I evaluated the classifiers using
+accuracy and macro-F1, and used the clustering output to generate
+interpretable two-level topic clusters from the text data.
+
+## Key Findings
+
+- Running TF-IDF and Sentence Transformer embeddings in parallel made it
+  possible to compare a sparse, interpretable representation against a
+  dense, semantic one on the same classification task.
+- The two-level topic clustering, with LLM-based labeling on top of
+  K-Means, produced topic labels that were legible to a human reader
+  without manual annotation of the clusters.
+
+## Reflections
+
+Combining classic ML with LLM-based labeling turned out to be a useful
+middle ground: K-Means gives you the structure, but raw cluster IDs mean
+nothing to a reader. Having an LLM label clusters after the fact, rather
+than trying to get an LLM to do the clustering itself, kept the pipeline
+both interpretable and cheap to run.
+
+[View on GitHub](https://github.com/vishalsrivastava1/nlp-20news-pipeline){.btn .btn-outline-secondary}

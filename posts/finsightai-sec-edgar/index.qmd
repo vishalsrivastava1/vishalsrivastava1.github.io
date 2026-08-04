@@ -1,0 +1,52 @@
+---
+title: "FinSightAI: Grounded Q&A over SEC Filings"
+author: "Vishal Srivastava"
+date: 2026-03-01
+categories: [nlp, rag, llm, finance]
+description: >
+  A retrieval-augmented generation pipeline for citation-backed Q&A over
+  hundreds of 10-K filings across 50 S&P 500 companies and five years of
+  data.
+---
+
+## The Problem
+
+10-K filings are long, dense, and inconsistent in structure across
+companies and years. Keyword search over them misses semantic matches, and
+asking an LLM to answer financial questions without grounding invites
+hallucinated numbers, which is close to the worst possible failure mode for
+a finance-facing tool.
+
+## My Approach
+
+I built a retrieval-augmented generation pipeline to enable grounded
+question-answering over hundreds of SEC 10-K filings, using Sentence
+Transformers embeddings paired with FAISS for vector search, specifically
+to get semantic retrieval that keyword matching couldn't reach.
+
+The harder part was the chunking. I designed a section-aware retrieval and
+chunking pipeline using a 1,200-token sliding window with overlap, so that
+a chunk boundary wouldn't split apart a table or a risk-factor paragraph in
+a way that lost meaning. That pipeline fed into Google's Gemini LLM to
+generate citation-backed financial insights across 50 S&P 500 companies and
+five years of filings.
+
+## Key Findings
+
+- Section-aware chunking noticeably improved retrieval quality over naive
+  fixed-length chunking, because filings have a predictable internal
+  structure (Item 1A, Item 7, etc.) that a generic sliding window ignores.
+- Grounding every generated answer in retrieved source chunks made the
+  outputs citation-backed rather than free-floating, which was the actual
+  point of the exercise: a financial answer without a traceable source
+  isn't usable.
+
+## Reflections
+
+The interesting failure modes in RAG systems live in the retrieval layer,
+not the generation layer. Most of the debugging time on this project went
+into chunk boundaries and embedding quality, not prompt engineering — a
+pattern I'd expect to hold on any domain with structured, document-heavy
+source material.
+
+[View on GitHub](https://github.com/TamarakareB/sec-edgar-pipeline-FinsightAI-){.btn .btn-outline-secondary}

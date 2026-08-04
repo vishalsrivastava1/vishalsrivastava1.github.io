@@ -1,0 +1,67 @@
+---
+title: "Tweeti: Predicting Emojis from Tweet Text"
+author: "Vishal Srivastava"
+date: 2026-05-25
+categories: [nlp, classification, streamlit, datathon]
+description: >
+  An end-to-end NLP system that predicts emojis from tweet text across 10
+  classes. Won the People's Choice Award at UCI Datathon 2026.
+---
+
+## The Problem
+
+Emojis feel obvious to a human reading a tweet. Teaching a model to pick the
+right one is not, because it has to read tone, sarcasm, and informal
+language from text alone. We took on the StrataScratch "Predicting Emojis in
+Tweets" task: given tweet text with the emojis stripped out, predict the
+emoji label. Ten classes, standard reporting (accuracy, precision, F1,
+confusion matrices), and a requirement that the experiments be reproducible.
+
+## My Approach
+
+I owned the NLP pipeline, modeling, and evaluation for the team. That meant
+building the path from raw tweet text to a scored prediction and making sure
+the numbers we reported were honest.
+
+On the feature side, I compared two representations of the same text: TF-IDF
+over word and character n-grams, and sentence embeddings from
+`all-MiniLM-L6-v2`. Character n-grams matter more than usual here because
+tweets are full of informal spelling that word-level features miss. On the
+modeling side, I trained and compared Naive Bayes, Logistic Regression,
+Linear SVM, and XGBoost, and balanced the training data while deliberately
+preserving the real-world test distribution so the reported metrics wouldn't
+lie about deployment performance.
+
+The evaluation work is where I caught the most important issue in the whole
+project (below). We shipped an interactive Streamlit dashboard so anyone
+could explore predictions and confusion patterns directly.
+
+## Key Findings
+
+- **Duplicate tweets were leaking across the train/test split**, which
+  inflated our early scores. Finding and fixing that leak was the single
+  biggest correction to the project's reported performance, and the
+  reminder that evaluation design matters as much as model choice.
+- Several emoji classes behave like **linguistic twins** — pairs like
+  ❤️ vs. 😊, or 😢 vs. 😭, show up in nearly identical textual contexts.
+  That puts a natural ceiling on text-only prediction, because even a human
+  would disagree on which of two equally valid emojis belongs.
+
+## Going Further
+
+The team extended the project by integrating Meta's TRIBE v2, a neuroscience
+dataset that decodes emoji categories from fMRI cortical activation patterns
+(20,484 features per brain sample). Because both modalities predict the same
+emoji classes, we could chain them: text to emoji to brain-sample lookup,
+connecting language-based emotion understanding to brain activation in one
+pipeline.
+
+## Reflections
+
+The leakage catch is the lesson I keep coming back to. A model that looks
+great because your test set is contaminated is worse than a modest model you
+can trust, and you only find the contamination if you're skeptical of your
+own good results. Built with Boris Chica, Bala Kausik Vazrala, and Sparsh
+Virwaney. Won the **People's Choice Award** at UCI Datathon 2026.
+
+[View on GitHub](https://github.com/bvazrala/uci_datathon_2026_project){.btn .btn-outline-secondary} &nbsp; [View on Devpost](https://devpost.com/software/tweeti){.btn .btn-outline-secondary}

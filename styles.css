@@ -1,1 +1,308 @@
-/* Custom styles — add your own here */
+/* Vishal Srivastava — portfolio theme
+   Palette: paper #FAF9F6, ink #1C1F26, indigo #2A4FB3, amber #C97A1A, hairline #DCD8CE
+   Type: Source Serif 4 (display) + Inter (body) + IBM Plex Mono (labels/eyebrows) */
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap');
+
+:root {
+  --paper: #FAF9F6;
+  --ink: #1C1F26;
+  --ink-soft: #545B68;
+  --indigo: #2A4FB3;
+  --amber: #C97A1A;
+  --hairline: #DCD8CE;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+h1 { font-weight: 700; }
+h2, h3 { font-weight: 600; }
+
+.quarto-listing-category, .listing-category, .quarto-category {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+a {
+  color: var(--indigo);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(42, 79, 179, 0.25);
+}
+
+a:hover {
+  border-bottom-color: var(--indigo);
+}
+
+.navbar {
+  background-color: var(--paper) !important;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.navbar-title, .navbar-brand {
+  font-family: 'Source Serif 4', serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.navbar-nav .nav-link {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink) !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--indigo) !important;
+}
+
+.hero {
+  padding: 4.5rem 0 3rem 0;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.25rem;
+}
+
+.hero h3 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--indigo);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+  max-width: 640px;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-radius: 2px;
+  padding: 0.55rem 1.1rem;
+}
+
+.btn-primary {
+  background-color: var(--indigo);
+  border-color: var(--indigo);
+}
+
+.btn-primary:hover {
+  background-color: #1F3D8F;
+  border-color: #1F3D8F;
+}
+
+.btn-outline-secondary {
+  color: var(--ink);
+  border-color: var(--hairline);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+h2 {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--hairline);
+  margin-top: 2.5rem;
+}
+
+.quarto-listing .quarto-post {
+  border-bottom: 1px solid var(--hairline);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.quarto-post .metadata {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.quarto-post .listing-title {
+  font-family: 'Source Serif 4', serif;
+  font-weight: 600;
+}
+
+.quarto-post .description {
+  color: var(--ink-soft);
+}
+
+.about-entity .about-image {
+  border-radius: 4px;
+}
+
+.about-entity .about-link {
+  border: 1px solid var(--hairline);
+  border-radius: 2px;
+}
+
+.about-entity .about-link:hover {
+  background-color: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+pre, code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.85em;
+}
+
+.page-footer {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--hairline);
+}
+
+/* ============================================================
+   Resume-style homepage
+   ============================================================ */
+
+.hero-sub {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--indigo);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin: 0.35rem 0 1.5rem 0;
+}
+
+.resume-entry {
+  margin-bottom: 1.4rem;
+}
+
+.resume-entry p {
+  margin-bottom: 0.3rem;
+}
+
+.resume-date {
+  float: right;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+/* Skills laid out as a clean definition grid */
+.skills-grid dl,
+.skills-grid {
+  margin-bottom: 0;
+}
+
+.skills-grid dt {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--indigo);
+  margin-top: 0.9rem;
+}
+
+.skills-grid dd {
+  margin-left: 0;
+  margin-bottom: 0.2rem;
+  color: var(--ink);
+}
+
+/* ============================================================
+   Project listing — clean, no image gutter, no underlines
+   ============================================================ */
+
+.quarto-listing .quarto-post {
+  display: block !important;
+  border-bottom: 1px solid var(--hairline);
+  padding-bottom: 1.4rem;
+  margin-bottom: 1.4rem;
+}
+
+.quarto-listing .quarto-post .thumbnail {
+  display: none !important;
+}
+
+.quarto-listing .quarto-post .body {
+  width: 100% !important;
+}
+
+.quarto-listing .quarto-post a {
+  border-bottom: none;
+}
+
+.quarto-listing .quarto-post .metadata {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.35rem;
+  border: none;
+}
+
+.quarto-listing .listing-title {
+  font-family: 'Source Serif 4', serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.quarto-listing .listing-title a {
+  color: var(--ink);
+}
+
+.quarto-listing .listing-title a:hover {
+  color: var(--indigo);
+}
+
+.quarto-listing .description {
+  color: var(--ink-soft);
+}
+
+/* Category chips — indigo keyword tags for a bit of color */
+.listing-category {
+  border: 1px solid rgba(42, 79, 179, 0.3) !important;
+  color: var(--indigo) !important;
+  background: rgba(42, 79, 179, 0.07) !important;
+  border-radius: 3px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.68rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: background 0.15s ease;
+}
+
+.listing-category:hover {
+  background: rgba(42, 79, 179, 0.14) !important;
+}
+
+/* Skill category labels pick up an amber tick for a second accent */
+.skills-grid dt::before {
+  content: "\25B8  ";
+  color: var(--amber);
+}

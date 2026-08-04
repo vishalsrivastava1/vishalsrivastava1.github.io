@@ -1,0 +1,58 @@
+---
+title: "A Conversational RAG Chatbot over NASA Publications"
+author: "Vishal Srivastava"
+date: 2026-02-10
+categories: [nlp, rag, llm, chatbot]
+description: >
+  A domain-expert chatbot that answers questions about NASA missions from a
+  corpus of technical publications, with hybrid retrieval, conversation
+  memory, and source citations.
+---
+
+## The Problem
+
+A pile of 60 NASA technical PDFs holds the answer to almost any question
+about a mission — if you're willing to read all of them. The goal here was a
+chatbot that could answer questions grounded in that corpus, hold a
+multi-turn conversation, and cite where each answer came from, so a user
+could verify it instead of trusting it blind.
+
+## My Approach
+
+Where my earlier [FinSightAI](../finsightai-sec-edgar/index.qmd) project was
+single-shot citation QA over financial filings, this one is built for
+conversation. Three design choices drove that:
+
+**Hybrid retrieval.** NASA reports are full of mission acronyms, spacecraft
+names, and numerical specs that pure semantic search misses. I paired dense
+vector search (Chroma) with keyword search so an exact-match term like a
+program name doesn't get lost in the embedding space.
+
+**Conversation memory.** People ask follow-ups. "What is the Artemis
+program?" then "when will it launch?" — the second query is meaningless
+without the first. I added memory and query expansion so the retriever
+interprets a follow-up in the context of what came before.
+
+**Source grounding.** Every answer carries explicit citations back to the
+source document and page, so the output is checkable, not just plausible.
+
+## Key Findings
+
+- The hybrid retriever reliably surfaced the right passages on mission
+  details, Mars research, and Artemis specifics where semantic-only search
+  had been dropping acronym-heavy queries.
+- Ingestion was the real engineering cost, not generation: 60 large reports
+  producing 200–500 chunks each meant embedding generation dominated the
+  runtime. That's the tradeoff of grounding — the expensive part happens
+  before anyone asks a question.
+
+## Reflections
+
+Building two RAG systems back to back taught me that "RAG" isn't one
+architecture. FinSightAI needed section-aware chunking because filings have
+rigid structure; this one needed hybrid retrieval and memory because the
+queries are conversational and acronym-dense. The retrieval layer is where
+the actual design decisions live — the generation step is almost the easy
+part.
+
+[View on GitHub](https://github.com/vishalsrivastava1/rag-domain-expert-chatbot){.btn .btn-outline-secondary}

@@ -1,0 +1,41 @@
+---
+title: "Detecting Suspicious & Fake Amazon Reviews"
+author: "Vishal Srivastava"
+date: 2025-12-01
+categories: [nlp, fraud-detection, python, clustering]
+description: >
+  Fraud detection on 500K+ Amazon reviews combining NLP sentiment features
+  with clustering and classification.
+---
+
+## The Problem
+
+Fraudulent reviews don't announce themselves. They're mixed into hundreds
+of thousands of legitimate ones, and the signal that separates them isn't
+always in what's said — sometimes it's in how it's said.
+
+## My Approach
+
+I built an NLP feature engineering pipeline using TextBlob and Python to
+extract sentiment and subjectivity features from review text, then
+combined clustering and classification techniques on a dataset of 500,000+
+reviews to separate suspicious activity from genuine reviews.
+
+## Key Findings
+
+- Fraudulent reviews turned out to be **40% more subjective** than
+  authentic ones — a signal that came directly out of the sentiment
+  feature engineering, not from any metadata about the reviewer.
+- The combined clustering and classification approach achieved strong
+  precision (**0.92**) at identifying behavioral patterns linked to
+  suspicious review activity.
+
+## Reflections
+
+Subjectivity as a fraud signal was the finding I didn't expect going in —
+it suggests fake reviews tend to over-perform emotionally rather than
+under-perform on specificity, which is a different failure mode than the
+generic "fake reviews are generic" assumption. That's the kind of thing you
+only find by engineering the feature and looking, not by assuming.
+
+[View on GitHub](https://github.com/vishalsrivastava1/Detecting-Suspicious-Amazon-Reviews){.btn .btn-outline-secondary}

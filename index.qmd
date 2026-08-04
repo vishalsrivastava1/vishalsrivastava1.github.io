@@ -1,11 +1,72 @@
 ---
-title: "Welcome!"
+title: ""
+listing:
+  - id: featured-projects
+    contents: "posts/*/index.qmd"
+    type: default
+    sort: "date desc"
+    fields: [date, title, description, categories]
 ---
 
-This is your portfolio site. Start by editing this page and `about.qmd` to make it your own.
+::: {.hero}
+# Vishal Srivastava
+[Data Scientist / Analyst · MS Business Analytics, UC Irvine]{.hero-sub}
 
-## Next Steps
+I turn messy data into decisions people can trust. Currently finishing my MS in Business Analytics at UC Irvine's Merage School of Business, coming off a capstone with Hyundai Capital America that won Best Capstone Project. I work across the full path: cleaning and structuring data, building and validating models, and making the results legible to the people who have to act on them.
 
-- Edit `about.qmd` with your info
-- Create a project post in `posts/`
-- Push to `main` and your site will auto-deploy
+[View Projects](#featured-projects){.btn .btn-primary} &nbsp; [Résumé](Vishal_Srivastava_Resume.pdf){.btn .btn-outline-secondary} &nbsp; [LinkedIn](https://www.linkedin.com/in/vishal-srivastava-1954aa1aa/){.btn .btn-outline-secondary} &nbsp; [GitHub](https://github.com/vishalsrivastava1){.btn .btn-outline-secondary}
+:::
+
+## Education
+
+::: {.resume-entry}
+**University of California, Irvine** — The Paul Merage School of Business [Aug 2026]{.resume-date}
+MS, Business Analytics · GPA 3.78 · Merage Scholarship
+Machine Learning & Deep Learning, Natural Language Processing, Statistics for Data Science, Management Science Analytics, Customer & Social Analytics, Big Data Management, Supply Chain Analytics
+:::
+
+::: {.resume-entry}
+**Birla Institute of Technology, Mesra** [Jun 2021]{.resume-date}
+BE, Mechanical Engineering
+:::
+
+## Experience
+
+::: {.resume-entry}
+**Student Data Scientist** — Hyundai Capital America (MSBA Capstone) [Jan – Jun 2026]{.resume-date}
+
+Validated an agentic AI decision system for Fleet-as-a-Service dealer allocation, benchmarking three optimization methods across 5,000 vehicles each and testing the human-in-the-loop application end to end before handoff. Team won Best Capstone Project. [Full write-up →](posts/zotlogic-faas/index.qmd)
+:::
+
+::: {.resume-entry}
+**Manager, Operation & Maintenance** — Tata Steel UISL [Jul 2022 – Jan 2023]{.resume-date}
+
+Analyzed performance data across 20+ mechanical systems to identify failure trends, implementing a data-driven maintenance strategy that cut unplanned downtime by 20%. Applied Root Cause Analysis and FMEA to diagnostic data to mitigate critical failure points during large-scale installations. Promoted from Graduate Trainee (Oct 2021 – Jun 2022).
+:::
+
+## Skills
+
+::: {.skills-grid}
+**Programming**
+: Python (Pandas, NumPy, Scikit-Learn), SQL, PostgreSQL, R
+
+**ML & Statistics**
+: Machine Learning, Deep Learning, Statistical Modeling, A/B Testing, Clustering, Classification
+
+**NLP & Generative AI**
+: NLP, Retrieval-Augmented Generation, Sentence Transformers, FAISS, Hugging Face, PyTorch, TensorFlow, Prompt Design, LLMs
+
+**Visualization & BI**
+: Tableau, Power BI, Matplotlib, Seaborn, Streamlit
+
+**Data & Cloud**
+: AWS Bedrock, Snowflake, Vector Search, Big Data Systems
+
+**Tools**
+: Git, Jupyter, Excel, Postman
+:::
+
+## Featured Projects
+
+:::{#featured-projects}
+:::
