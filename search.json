@@ -1,44 +1,408 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Vishal Srivastava",
+    "section": "",
+    "text": "Data Scientist / Analyst · MS Business Analytics, UC Irvine\nI turn messy data into decisions people can trust. Currently finishing my MS in Business Analytics at UC Irvine’s Merage School of Business, coming off a capstone with Hyundai Capital America that won Best Capstone Project. I work across the full path: cleaning and structuring data, building and validating models, and making the results legible to the people who have to act on them.\nView Projects   Résumé   LinkedIn   GitHub"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Vishal Srivastava",
+    "section": "Education",
+    "text": "Education\n\nUniversity of California, Irvine — The Paul Merage School of Business Aug 2026 MS, Business Analytics · GPA 3.78 · Merage Scholarship Machine Learning & Deep Learning, Natural Language Processing, Statistics for Data Science, Management Science Analytics, Customer & Social Analytics, Big Data Management, Supply Chain Analytics\n\n\nBirla Institute of Technology, Mesra Jun 2021 BE, Mechanical Engineering"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Vishal Srivastava",
+    "section": "Experience",
+    "text": "Experience\n\nStudent Data Scientist — Hyundai Capital America (MSBA Capstone) Jan – Jun 2026\nValidated an agentic AI decision system for Fleet-as-a-Service dealer allocation, benchmarking three optimization methods across 5,000 vehicles each and testing the human-in-the-loop application end to end before handoff. Team won Best Capstone Project. Full write-up →\n\n\nManager, Operation & Maintenance — Tata Steel UISL Jul 2022 – Jan 2023\nAnalyzed performance data across 20+ mechanical systems to identify failure trends, implementing a data-driven maintenance strategy that cut unplanned downtime by 20%. Applied Root Cause Analysis and FMEA to diagnostic data to mitigate critical failure points during large-scale installations. Promoted from Graduate Trainee (Oct 2021 – Jun 2022)."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Vishal Srivastava",
+    "section": "Skills",
+    "text": "Skills\n\n\nProgramming\n\nPython (Pandas, NumPy, Scikit-Learn), SQL, PostgreSQL, R\n\nML & Statistics\n\nMachine Learning, Deep Learning, Statistical Modeling, A/B Testing, Clustering, Classification\n\nNLP & Generative AI\n\nNLP, Retrieval-Augmented Generation, Sentence Transformers, FAISS, Hugging Face, PyTorch, TensorFlow, Prompt Design, LLMs\n\nVisualization & BI\n\nTableau, Power BI, Matplotlib, Seaborn, Streamlit\n\nData & Cloud\n\nAWS Bedrock, Snowflake, Vector Search, Big Data Systems\n\nTools\n\nGit, Jupyter, Excel, Postman"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Vishal Srivastava",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\n\n\n\n\nZotLogic: Agentic AI for Fleet Allocation\n\n\n\ncapstone\n\nagentic-ai\n\noptimization\n\naws\n\n\n\nA capstone with Hyundai Capital America — an agentic AI decision system for Fleet-as-a-Service dealer assignment, built on AWS Bedrock with an ILP optimization engine underneath. Won Best Capstone Project.\n\n\n\n\n\nJun 2, 2026\n\n\n\n\n\n\n\nTweeti: Predicting Emojis from Tweet Text\n\n\n\nnlp\n\nclassification\n\nstreamlit\n\ndatathon\n\n\n\nAn end-to-end NLP system that predicts emojis from tweet text across 10 classes. Won the People’s Choice Award at UCI Datathon 2026.\n\n\n\n\n\nMay 25, 2026\n\n\n\n\n\n\n\nAgentforce-Inspired Customer Support Triage Assistant\n\n\n\nagentic-ai\n\nstreamlit\n\nproduct\n\nautomation\n\n\n\nA prototype support-triage workflow that classifies cases, recommends knowledge articles, and flags escalations — modeled on Salesforce Agentforce patterns.\n\n\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\nRetail Shelf Monitoring with YOLOv8\n\n\n\ncomputer-vision\n\ndeep-learning\n\nyolo\n\npython\n\n\n\nA computer vision system that detects products on retail shelves, estimates occupancy, and flags restock needs — built on YOLOv8 and the SKU110K dataset.\n\n\n\n\n\nApr 15, 2026\n\n\n\n\n\n\n\n20 Newsgroups NLP Pipeline\n\n\n\nnlp\n\nclassification\n\nclustering\n\npython\n\n\n\nA modular NLP pipeline combining supervised classification and LLM-labeled clustering for document classification and topic discovery.\n\n\n\n\n\nMar 1, 2026\n\n\n\n\n\n\n\nFinSightAI: Grounded Q&A over SEC Filings\n\n\n\nnlp\n\nrag\n\nllm\n\nfinance\n\n\n\nA retrieval-augmented generation pipeline for citation-backed Q&A over hundreds of 10-K filings across 50 S&P 500 companies and five years of data.\n\n\n\n\n\nMar 1, 2026\n\n\n\n\n\n\n\nA Conversational RAG Chatbot over NASA Publications\n\n\n\nnlp\n\nrag\n\nllm\n\nchatbot\n\n\n\nA domain-expert chatbot that answers questions about NASA missions from a corpus of technical publications, with hybrid retrieval, conversation memory, and source citations.\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\n\n\nInside Sephora Reviews: What Drives a High Rating\n\n\n\nanalysis\n\neda\n\nbusiness-analytics\n\npython\n\n\n\nAnalyzing ~1M Sephora skincare reviews to separate genuinely high-performing products from ratings inflated by low review volume.\n\n\n\n\n\nDec 5, 2025\n\n\n\n\n\n\n\nDetecting Suspicious & Fake Amazon Reviews\n\n\n\nnlp\n\nfraud-detection\n\npython\n\nclustering\n\n\n\nFraud detection on 500K+ Amazon reviews combining NLP sentiment features with clustering and classification.\n\n\n\n\n\nDec 1, 2025\n\n\n\n\n\n\n\nUnderstanding Spotify User Segments\n\n\n\nanalysis\n\npython\n\nclustering\n\nsql\n\n\n\nClustering Spotify user behavior into segments to explain retention and engagement patterns from raw, messy interaction data.\n\n\n\n\n\nDec 1, 2025\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/fake-review-detection/index.html",
+    "href": "posts/fake-review-detection/index.html",
+    "title": "Detecting Suspicious & Fake Amazon Reviews",
+    "section": "",
+    "text": "Fraudulent reviews don’t announce themselves. They’re mixed into hundreds of thousands of legitimate ones, and the signal that separates them isn’t always in what’s said — sometimes it’s in how it’s said."
+  },
+  {
+    "objectID": "posts/fake-review-detection/index.html#the-problem",
+    "href": "posts/fake-review-detection/index.html#the-problem",
+    "title": "Detecting Suspicious & Fake Amazon Reviews",
+    "section": "",
+    "text": "Fraudulent reviews don’t announce themselves. They’re mixed into hundreds of thousands of legitimate ones, and the signal that separates them isn’t always in what’s said — sometimes it’s in how it’s said."
+  },
+  {
+    "objectID": "posts/fake-review-detection/index.html#my-approach",
+    "href": "posts/fake-review-detection/index.html#my-approach",
+    "title": "Detecting Suspicious & Fake Amazon Reviews",
+    "section": "My Approach",
+    "text": "My Approach\nI built an NLP feature engineering pipeline using TextBlob and Python to extract sentiment and subjectivity features from review text, then combined clustering and classification techniques on a dataset of 500,000+ reviews to separate suspicious activity from genuine reviews."
+  },
+  {
+    "objectID": "posts/fake-review-detection/index.html#key-findings",
+    "href": "posts/fake-review-detection/index.html#key-findings",
+    "title": "Detecting Suspicious & Fake Amazon Reviews",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nFraudulent reviews turned out to be 40% more subjective than authentic ones — a signal that came directly out of the sentiment feature engineering, not from any metadata about the reviewer.\nThe combined clustering and classification approach achieved strong precision (0.92) at identifying behavioral patterns linked to suspicious review activity."
+  },
+  {
+    "objectID": "posts/fake-review-detection/index.html#reflections",
+    "href": "posts/fake-review-detection/index.html#reflections",
+    "title": "Detecting Suspicious & Fake Amazon Reviews",
+    "section": "Reflections",
+    "text": "Reflections\nSubjectivity as a fraud signal was the finding I didn’t expect going in — it suggests fake reviews tend to over-perform emotionally rather than under-perform on specificity, which is a different failure mode than the generic “fake reviews are generic” assumption. That’s the kind of thing you only find by engineering the feature and looking, not by assuming.\nView on GitHub"
+  },
+  {
+    "objectID": "posts/agentforce-triage/index.html",
+    "href": "posts/agentforce-triage/index.html",
+    "title": "Agentforce-Inspired Customer Support Triage Assistant",
+    "section": "",
+    "text": "Support teams triage cases against a mix of intuition and static rules: what’s urgent, what’s routine, what needs to be escalated, and what knowledge article already answers the question. That process doesn’t scale cleanly, and it’s exactly the kind of workflow the Agentforce pattern (agent reads context, recommends an action, human decides) is built for."
+  },
+  {
+    "objectID": "posts/agentforce-triage/index.html#the-problem",
+    "href": "posts/agentforce-triage/index.html#the-problem",
+    "title": "Agentforce-Inspired Customer Support Triage Assistant",
+    "section": "",
+    "text": "Support teams triage cases against a mix of intuition and static rules: what’s urgent, what’s routine, what needs to be escalated, and what knowledge article already answers the question. That process doesn’t scale cleanly, and it’s exactly the kind of workflow the Agentforce pattern (agent reads context, recommends an action, human decides) is built for."
+  },
+  {
+    "objectID": "posts/agentforce-triage/index.html#my-approach",
+    "href": "posts/agentforce-triage/index.html#my-approach",
+    "title": "Agentforce-Inspired Customer Support Triage Assistant",
+    "section": "My Approach",
+    "text": "My Approach\nI built a customer support automation prototype using Python, Streamlit, and rule-based logic to classify support cases, recommend knowledge articles, suggest next-best actions, and flag escalations. The design goal was to simulate real Salesforce/Agentforce use cases end to end: case summarization, priority scoring, knowledge retrieval, escalation routing, and a plain-language explanation of the business impact behind each recommendation."
+  },
+  {
+    "objectID": "posts/agentforce-triage/index.html#key-findings",
+    "href": "posts/agentforce-triage/index.html#key-findings",
+    "title": "Agentforce-Inspired Customer Support Triage Assistant",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nStructuring the workflow around explicit stages (summarize, score, retrieve, route, explain) made the prototype’s decisions auditable — every recommendation traced back to a specific stage instead of a black box classification.\nPrioritizing business-impact explanation as its own step, not an afterthought, mattered more for usability than the classification accuracy itself. A support agent trusts a recommendation faster when they can see why it was made."
+  },
+  {
+    "objectID": "posts/agentforce-triage/index.html#reflections",
+    "href": "posts/agentforce-triage/index.html#reflections",
+    "title": "Agentforce-Inspired Customer Support Triage Assistant",
+    "section": "Reflections",
+    "text": "Reflections\nThis was the project where I spent the most time thinking about the interface between an automated recommendation and a human who still has to own the decision, which is the same tension that showed up later in the ZotLogic capstone’s operator-approval design. It’s a pattern worth building for deliberately rather than bolting on at the end.\nView on GitHub"
+  },
+  {
+    "objectID": "posts/sephora-reviews/index.html",
+    "href": "posts/sephora-reviews/index.html",
+    "title": "Inside Sephora Reviews: What Drives a High Rating",
+    "section": "",
+    "text": "Online reviews move purchases, but a 5-star average on a product with four reviews doesn’t mean the same thing as a 4.6 on a product with ten thousand. Sephora needed to tell the difference: which products are genuinely high-performing, and how much of a high rating is just noise from thin review counts."
+  },
+  {
+    "objectID": "posts/sephora-reviews/index.html#the-problem",
+    "href": "posts/sephora-reviews/index.html#the-problem",
+    "title": "Inside Sephora Reviews: What Drives a High Rating",
+    "section": "",
+    "text": "Online reviews move purchases, but a 5-star average on a product with four reviews doesn’t mean the same thing as a 4.6 on a product with ten thousand. Sephora needed to tell the difference: which products are genuinely high-performing, and how much of a high rating is just noise from thin review counts."
+  },
+  {
+    "objectID": "posts/sephora-reviews/index.html#my-approach",
+    "href": "posts/sephora-reviews/index.html#my-approach",
+    "title": "Inside Sephora Reviews: What Drives a High Rating",
+    "section": "My Approach",
+    "text": "My Approach\nThis was a five-person team project on the Kaggle Sephora dataset — 8,000+ products and roughly a million customer reviews. My role was the exploratory and interpretation side: I ran the EDA, built the visualizations, engineered the review-based features the models used, and translated the model outputs into business recommendations.\nOn the analysis side, I dug into rating distributions, class imbalance, and review-volume patterns — new vs. existing products, Sephora-exclusive lines, category breakdowns — to surface the biases that would otherwise quietly distort any model trained on this data. The features I engineered (average rating, review count, and related signals aggregated to the product level) fed the team’s classification models (Logistic Regression and Random Forest, validated with 5-fold stratified cross-validation) predicting whether a product lands above a 4-star average."
+  },
+  {
+    "objectID": "posts/sephora-reviews/index.html#key-findings",
+    "href": "posts/sephora-reviews/index.html#key-findings",
+    "title": "Inside Sephora Reviews: What Drives a High Rating",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nReview count was the strongest predictor of a stable high rating — more than price, category, or brand. That’s the finding that reframes the whole business question: rating reliability is a function of volume.\nProducts with very low review counts showed inflated ratings that didn’t hold up, which is exactly the noise Sephora needed to filter out.\nA handful of brands (Caudalie, StriVectin, Dermalogica) and hydration-focused skincare categories were consistently associated with higher-rated products."
+  },
+  {
+    "objectID": "posts/sephora-reviews/index.html#reflections",
+    "href": "posts/sephora-reviews/index.html#reflections",
+    "title": "Inside Sephora Reviews: What Drives a High Rating",
+    "section": "Reflections",
+    "text": "Reflections\nThe recommendation that came out of this was almost the inverse of the naive read: instead of trusting the highest star averages, treat review volume as a trust signal and push review generation on thin-count products so their ratings mean something. Most of that insight came from the EDA stage, not the model — the visualizations of the review-volume bias did more to frame the problem than any single accuracy score.\nView on GitHub"
+  },
+  {
+    "objectID": "posts/spotify-user-segments/index.html",
+    "href": "posts/spotify-user-segments/index.html",
+    "title": "Understanding Spotify User Segments",
+    "section": "",
+    "text": "Spotify’s user behavior data comes in nested, multi-entry form — a single user can generate dozens of listening events across sessions, devices, and content types. Before any segmentation is possible, that data has to be flattened into something a clustering model can actually use, and someone has to decide what “engagement” and “retention” mean well enough to explain them to a non-technical audience."
+  },
+  {
+    "objectID": "posts/spotify-user-segments/index.html#the-problem",
+    "href": "posts/spotify-user-segments/index.html#the-problem",
+    "title": "Understanding Spotify User Segments",
+    "section": "",
+    "text": "Spotify’s user behavior data comes in nested, multi-entry form — a single user can generate dozens of listening events across sessions, devices, and content types. Before any segmentation is possible, that data has to be flattened into something a clustering model can actually use, and someone has to decide what “engagement” and “retention” mean well enough to explain them to a non-technical audience."
+  },
+  {
+    "objectID": "posts/spotify-user-segments/index.html#my-approach",
+    "href": "posts/spotify-user-segments/index.html#my-approach",
+    "title": "Understanding Spotify User Segments",
+    "section": "My Approach",
+    "text": "My Approach\nI engineered a data pipeline in Python to clean and transform the behavioral dataset, using row explosion techniques to handle the multi-entry user interactions properly rather than collapsing them into lossy aggregates. From there I supported development of a K-Means clustering model and queried the structured datasets using SQL and Python to turn raw behavioral data into analysis-ready tables for segmentation.\nVisualization was a core part of communicating this to stakeholders who weren’t going to read the clustering math: I built out Seaborn and Matplotlib visualizations specifically aimed at surfacing retention and engagement patterns in a way that was legible without a data science background."
+  },
+  {
+    "objectID": "posts/spotify-user-segments/index.html#key-findings",
+    "href": "posts/spotify-user-segments/index.html#key-findings",
+    "title": "Understanding Spotify User Segments",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nThe row-explosion approach preserved session-level detail that a naive groupby would have flattened away, which changed which users looked like “high engagement” versus which ones actually were.\nK-Means on the cleaned, feature-engineered dataset produced segments with clearly different retention and engagement profiles, visualized directly for stakeholder review rather than left as raw cluster labels."
+  },
+  {
+    "objectID": "posts/spotify-user-segments/index.html#reflections",
+    "href": "posts/spotify-user-segments/index.html#reflections",
+    "title": "Understanding Spotify User Segments",
+    "section": "Reflections",
+    "text": "Reflections\nThis project was as much a data engineering exercise as an analytics one — most of the actual insight depended on getting the transformation and row-handling right before the clustering step even started. That ordering (clean and structure first, model second, visualize for the audience third) is something I’ve carried into every project since.\nView on GitHub"
+  },
+  {
+    "objectID": "posts/rag-nasa-chatbot/index.html",
+    "href": "posts/rag-nasa-chatbot/index.html",
+    "title": "A Conversational RAG Chatbot over NASA Publications",
+    "section": "",
+    "text": "A pile of 60 NASA technical PDFs holds the answer to almost any question about a mission — if you’re willing to read all of them. The goal here was a chatbot that could answer questions grounded in that corpus, hold a multi-turn conversation, and cite where each answer came from, so a user could verify it instead of trusting it blind."
+  },
+  {
+    "objectID": "posts/rag-nasa-chatbot/index.html#the-problem",
+    "href": "posts/rag-nasa-chatbot/index.html#the-problem",
+    "title": "A Conversational RAG Chatbot over NASA Publications",
+    "section": "",
+    "text": "A pile of 60 NASA technical PDFs holds the answer to almost any question about a mission — if you’re willing to read all of them. The goal here was a chatbot that could answer questions grounded in that corpus, hold a multi-turn conversation, and cite where each answer came from, so a user could verify it instead of trusting it blind."
+  },
+  {
+    "objectID": "posts/rag-nasa-chatbot/index.html#my-approach",
+    "href": "posts/rag-nasa-chatbot/index.html#my-approach",
+    "title": "A Conversational RAG Chatbot over NASA Publications",
+    "section": "My Approach",
+    "text": "My Approach\nWhere my earlier FinSightAI project was single-shot citation QA over financial filings, this one is built for conversation. Three design choices drove that:\nHybrid retrieval. NASA reports are full of mission acronyms, spacecraft names, and numerical specs that pure semantic search misses. I paired dense vector search (Chroma) with keyword search so an exact-match term like a program name doesn’t get lost in the embedding space.\nConversation memory. People ask follow-ups. “What is the Artemis program?” then “when will it launch?” — the second query is meaningless without the first. I added memory and query expansion so the retriever interprets a follow-up in the context of what came before.\nSource grounding. Every answer carries explicit citations back to the source document and page, so the output is checkable, not just plausible."
+  },
+  {
+    "objectID": "posts/rag-nasa-chatbot/index.html#key-findings",
+    "href": "posts/rag-nasa-chatbot/index.html#key-findings",
+    "title": "A Conversational RAG Chatbot over NASA Publications",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nThe hybrid retriever reliably surfaced the right passages on mission details, Mars research, and Artemis specifics where semantic-only search had been dropping acronym-heavy queries.\nIngestion was the real engineering cost, not generation: 60 large reports producing 200–500 chunks each meant embedding generation dominated the runtime. That’s the tradeoff of grounding — the expensive part happens before anyone asks a question."
+  },
+  {
+    "objectID": "posts/rag-nasa-chatbot/index.html#reflections",
+    "href": "posts/rag-nasa-chatbot/index.html#reflections",
+    "title": "A Conversational RAG Chatbot over NASA Publications",
+    "section": "Reflections",
+    "text": "Reflections\nBuilding two RAG systems back to back taught me that “RAG” isn’t one architecture. FinSightAI needed section-aware chunking because filings have rigid structure; this one needed hybrid retrieval and memory because the queries are conversational and acronym-dense. The retrieval layer is where the actual design decisions live — the generation step is almost the easy part.\nView on GitHub"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About Me",
     "section": "",
-    "text": "Aspiring Analytics professional with a strong foundation in data-driven decision-making and problem-solving. Experienced in managing operations, maintenance, and team coordination, with hands-on exposure to Python, SQL, data analysis, and machine learning. Passionate about turning data into actionable insights and eager to contribute to impactful analytics projects. Currently pursuing my MS in Business Analytics at UC Irvine, I am excited to apply my skills and knowledge to real-world challenges in the field of analytics."
+    "text": "I’m finishing my MS in Business Analytics at UC Irvine’s Paul Merage School of Business, graduating August 2026 as a Merage Scholarship recipient. Before that, I ran operations and maintenance for large-scale infrastructure at Tata Steel UISL, after a mechanical engineering degree from BIT Mesra.\nMost recently I worked with Hyundai Capital America on a capstone project called ZotLogic: an agentic AI system for fleet allocation, built on AWS Bedrock with Claude as the reasoning agent. My part was validation, benchmarking three optimization approaches against each other and proving the numbers held up before anyone signed off on them. The team won Best Capstone Project for it.\nI like problems where the data is messy and the stakeholders don’t agree yet on what “good” looks like. Outside the capstone I’ve built fraud detection models on Amazon reviews, segmented Spotify users, put together a retrieval-augmented pipeline over SEC filings, and shipped a support-triage prototype. Details on all of it are in the project write-ups.\nI’m looking for Data Scientist, Data Analyst, Business Analyst, and Product Manager roles. If any of this overlaps with what you’re building, reach out."
+  },
+  {
+    "objectID": "posts/tweeti-datathon/index.html",
+    "href": "posts/tweeti-datathon/index.html",
+    "title": "Tweeti: Predicting Emojis from Tweet Text",
+    "section": "",
+    "text": "Emojis feel obvious to a human reading a tweet. Teaching a model to pick the right one is not, because it has to read tone, sarcasm, and informal language from text alone. We took on the StrataScratch “Predicting Emojis in Tweets” task: given tweet text with the emojis stripped out, predict the emoji label. Ten classes, standard reporting (accuracy, precision, F1, confusion matrices), and a requirement that the experiments be reproducible."
+  },
+  {
+    "objectID": "posts/tweeti-datathon/index.html#the-problem",
+    "href": "posts/tweeti-datathon/index.html#the-problem",
+    "title": "Tweeti: Predicting Emojis from Tweet Text",
+    "section": "",
+    "text": "Emojis feel obvious to a human reading a tweet. Teaching a model to pick the right one is not, because it has to read tone, sarcasm, and informal language from text alone. We took on the StrataScratch “Predicting Emojis in Tweets” task: given tweet text with the emojis stripped out, predict the emoji label. Ten classes, standard reporting (accuracy, precision, F1, confusion matrices), and a requirement that the experiments be reproducible."
+  },
+  {
+    "objectID": "posts/tweeti-datathon/index.html#my-approach",
+    "href": "posts/tweeti-datathon/index.html#my-approach",
+    "title": "Tweeti: Predicting Emojis from Tweet Text",
+    "section": "My Approach",
+    "text": "My Approach\nI owned the NLP pipeline, modeling, and evaluation for the team. That meant building the path from raw tweet text to a scored prediction and making sure the numbers we reported were honest.\nOn the feature side, I compared two representations of the same text: TF-IDF over word and character n-grams, and sentence embeddings from all-MiniLM-L6-v2. Character n-grams matter more than usual here because tweets are full of informal spelling that word-level features miss. On the modeling side, I trained and compared Naive Bayes, Logistic Regression, Linear SVM, and XGBoost, and balanced the training data while deliberately preserving the real-world test distribution so the reported metrics wouldn’t lie about deployment performance.\nThe evaluation work is where I caught the most important issue in the whole project (below). We shipped an interactive Streamlit dashboard so anyone could explore predictions and confusion patterns directly."
+  },
+  {
+    "objectID": "posts/tweeti-datathon/index.html#key-findings",
+    "href": "posts/tweeti-datathon/index.html#key-findings",
+    "title": "Tweeti: Predicting Emojis from Tweet Text",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nDuplicate tweets were leaking across the train/test split, which inflated our early scores. Finding and fixing that leak was the single biggest correction to the project’s reported performance, and the reminder that evaluation design matters as much as model choice.\nSeveral emoji classes behave like linguistic twins — pairs like ❤️ vs. 😊, or 😢 vs. 😭, show up in nearly identical textual contexts. That puts a natural ceiling on text-only prediction, because even a human would disagree on which of two equally valid emojis belongs."
+  },
+  {
+    "objectID": "posts/tweeti-datathon/index.html#going-further",
+    "href": "posts/tweeti-datathon/index.html#going-further",
+    "title": "Tweeti: Predicting Emojis from Tweet Text",
+    "section": "Going Further",
+    "text": "Going Further\nThe team extended the project by integrating Meta’s TRIBE v2, a neuroscience dataset that decodes emoji categories from fMRI cortical activation patterns (20,484 features per brain sample). Because both modalities predict the same emoji classes, we could chain them: text to emoji to brain-sample lookup, connecting language-based emotion understanding to brain activation in one pipeline."
+  },
+  {
+    "objectID": "posts/tweeti-datathon/index.html#reflections",
+    "href": "posts/tweeti-datathon/index.html#reflections",
+    "title": "Tweeti: Predicting Emojis from Tweet Text",
+    "section": "Reflections",
+    "text": "Reflections\nThe leakage catch is the lesson I keep coming back to. A model that looks great because your test set is contaminated is worse than a modest model you can trust, and you only find the contamination if you’re skeptical of your own good results. Built with Boris Chica, Bala Kausik Vazrala, and Sparsh Virwaney. Won the People’s Choice Award at UCI Datathon 2026.\nView on GitHub   View on Devpost"
+  },
+  {
+    "objectID": "posts/20-newsgroups-nlp/index.html",
+    "href": "posts/20-newsgroups-nlp/index.html",
+    "title": "20 Newsgroups NLP Pipeline",
+    "section": "",
+    "text": "The 20 Newsgroups dataset is a classic benchmark, but the interesting question isn’t just “can you classify these documents” — it’s whether you can also discover the topic structure inside a category without hand labeling it, and whether classic ML and LLM-assisted labeling actually agree with each other."
+  },
+  {
+    "objectID": "posts/20-newsgroups-nlp/index.html#the-problem",
+    "href": "posts/20-newsgroups-nlp/index.html#the-problem",
+    "title": "20 Newsgroups NLP Pipeline",
+    "section": "",
+    "text": "The 20 Newsgroups dataset is a classic benchmark, but the interesting question isn’t just “can you classify these documents” — it’s whether you can also discover the topic structure inside a category without hand labeling it, and whether classic ML and LLM-assisted labeling actually agree with each other."
+  },
+  {
+    "objectID": "posts/20-newsgroups-nlp/index.html#my-approach",
+    "href": "posts/20-newsgroups-nlp/index.html#my-approach",
+    "title": "20 Newsgroups NLP Pipeline",
+    "section": "My Approach",
+    "text": "My Approach\nI built a modular NLP pipeline on the dataset implementing TF-IDF and Sentence Transformer embeddings as parallel feature representations, supervised classifiers (Logistic Regression, SVM, Random Forest) for document classification, and K-Means clustering with LLM-based topic labeling for semantic topic discovery. I evaluated the classifiers using accuracy and macro-F1, and used the clustering output to generate interpretable two-level topic clusters from the text data."
+  },
+  {
+    "objectID": "posts/20-newsgroups-nlp/index.html#key-findings",
+    "href": "posts/20-newsgroups-nlp/index.html#key-findings",
+    "title": "20 Newsgroups NLP Pipeline",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nRunning TF-IDF and Sentence Transformer embeddings in parallel made it possible to compare a sparse, interpretable representation against a dense, semantic one on the same classification task.\nThe two-level topic clustering, with LLM-based labeling on top of K-Means, produced topic labels that were legible to a human reader without manual annotation of the clusters."
+  },
+  {
+    "objectID": "posts/20-newsgroups-nlp/index.html#reflections",
+    "href": "posts/20-newsgroups-nlp/index.html#reflections",
+    "title": "20 Newsgroups NLP Pipeline",
+    "section": "Reflections",
+    "text": "Reflections\nCombining classic ML with LLM-based labeling turned out to be a useful middle ground: K-Means gives you the structure, but raw cluster IDs mean nothing to a reader. Having an LLM label clusters after the fact, rather than trying to get an LLM to do the clustering itself, kept the pipeline both interpretable and cheap to run.\nView on GitHub"
+  },
+  {
+    "objectID": "posts/zotlogic-faas/index.html",
+    "href": "posts/zotlogic-faas/index.html",
+    "title": "ZotLogic: Agentic AI for Fleet Allocation",
+    "section": "",
+    "text": "Hyundai Capital America runs a Fleet-as-a-Service program that has to route vehicles to dealers every week. Demand shifts across the dealer network, utilization and tax exposure both matter, and cross-dealer tradeoffs get missed when the process runs on manual rules. HCA needed a repeatable allocation workflow that could recommend one destination per vehicle while balancing dealer demand, utilization, distance, tax exposure, and transportation cost, and that kept a human operator in control of the final call."
+  },
+  {
+    "objectID": "posts/zotlogic-faas/index.html#the-problem",
+    "href": "posts/zotlogic-faas/index.html#the-problem",
+    "title": "ZotLogic: Agentic AI for Fleet Allocation",
+    "section": "",
+    "text": "Hyundai Capital America runs a Fleet-as-a-Service program that has to route vehicles to dealers every week. Demand shifts across the dealer network, utilization and tax exposure both matter, and cross-dealer tradeoffs get missed when the process runs on manual rules. HCA needed a repeatable allocation workflow that could recommend one destination per vehicle while balancing dealer demand, utilization, distance, tax exposure, and transportation cost, and that kept a human operator in control of the final call."
+  },
+  {
+    "objectID": "posts/zotlogic-faas/index.html#my-approach",
+    "href": "posts/zotlogic-faas/index.html#my-approach",
+    "title": "ZotLogic: Agentic AI for Fleet Allocation",
+    "section": "My Approach",
+    "text": "My Approach\nI worked on this as part of a five-person MSBA capstone team (ZotLogic), under a 298B capstone course with HCA as the client. My role was validation, benchmarking, and evaluation, not system architecture. The system itself paired an optimization engine with an agentic AI advisor built on AWS Bedrock, using Claude as the natural-language layer that explains recommendations, runs what-if checks, and drafts constraint changes for operator approval, without ever taking the decision away from the operator.\nMy job was to make sure the optimizer’s numbers actually meant something. That meant testing three allocation methods head-to-head:\n\nGreedy — each vehicle goes to the nearest dealer with room\nAdditive ILP — every vehicle-dealer pair scored on utilization, rental status, distance, and tax, solved as a full mathematical optimization\nBucket ILP — dealers sorted into size tiers first, then vehicles matched to the largest tier with room\n\nI ran all three against 100 benchmark batches of 50 vehicles each (5,000 vehicles per method) and compared them on destination utilization and tax exposure, then worked with the team to validate the modeling assumptions against HCA’s actual constraints across biweekly client checkpoints.\nBeyond the benchmarks, I tested the human-in-the-loop application end to end — the FastAPI backend and the AWS Bedrock agent layer — verifying that the model outputs held up against HCA’s business requirements and flagging issues before handoff. In the biweekly sponsor reviews I helped validate assumptions and clarify requirements, and the work shipped as a handoff-ready package of the application, validation outputs, and configuration files."
+  },
+  {
+    "objectID": "posts/zotlogic-faas/index.html#key-findings",
+    "href": "posts/zotlogic-faas/index.html#key-findings",
+    "title": "ZotLogic: Agentic AI for Fleet Allocation",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nThe Additive ILP method pushed average destination utilization to 82.6–83%, versus 67.1% for the Greedy baseline — a meaningful jump in how efficiently the fleet gets placed.\nIt also cut annual tax exposure by roughly $5.6K–$5.8K per 50-vehicle batch compared to Greedy.\nThe tradeoff was distance: Greedy drives fewer total miles because it always picks the nearest dealer. The optimizer accepts some extra distance in exchange for better utilization and lower tax exposure, and that tradeoff was one of the things we had to make explicit to HCA rather than bury in a single score.\nBucket ILP performed close to Additive ILP on utilization (83%) with slightly less tax savings (45% vs. 47% relative to Greedy), which mattered for the team’s discussion of interpretability vs. raw performance."
+  },
+  {
+    "objectID": "posts/zotlogic-faas/index.html#reflections",
+    "href": "posts/zotlogic-faas/index.html#reflections",
+    "title": "ZotLogic: Agentic AI for Fleet Allocation",
+    "section": "Reflections",
+    "text": "Reflections\nThe technical build (the Bedrock agent, the ILP formulation, the dashboard) was a team effort led by teammates with the systems background for it. What I took ownership of was making sure the headline numbers could survive scrutiny: running the benchmarks, checking the assumptions behind the scoring weights, and being the person in the room who could answer “how do we know this is actually better” with data instead of a demo.\nThe project shipped as a 17-item handover bundle for HCA, including deployment docs, benchmark scripts, and the raw CSV evidence behind every number above, and the team won Best Capstone Project for the cohort."
   },
   {
     "objectID": "posts/index.html",
     "href": "posts/index.html",
-    "title": "Posts",
+    "title": "Projects",
     "section": "",
-    "text": "This page automatically lists all posts placed in the posts/ folder.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMy first post\n\n\n\n\n\n\n\n\nMar 2, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Write-ups on the analytics and ML projects I’ve built, from an award-winning capstone with Hyundai Capital America to smaller solo projects out of coursework.\n\n\n\n\n\n\n\n\n\nZotLogic: Agentic AI for Fleet Allocation\n\n\n\ncapstone\n\nagentic-ai\n\noptimization\n\naws\n\n\n\nA capstone with Hyundai Capital America — an agentic AI decision system for Fleet-as-a-Service dealer assignment, built on AWS Bedrock with an ILP optimization engine underneath. Won Best Capstone Project.\n\n\n\n\n\nJun 2, 2026\n\n\n\n\n\n\n\nTweeti: Predicting Emojis from Tweet Text\n\n\n\nnlp\n\nclassification\n\nstreamlit\n\ndatathon\n\n\n\nAn end-to-end NLP system that predicts emojis from tweet text across 10 classes. Won the People’s Choice Award at UCI Datathon 2026.\n\n\n\n\n\nMay 25, 2026\n\n\n\n\n\n\n\nAgentforce-Inspired Customer Support Triage Assistant\n\n\n\nagentic-ai\n\nstreamlit\n\nproduct\n\nautomation\n\n\n\nA prototype support-triage workflow that classifies cases, recommends knowledge articles, and flags escalations — modeled on Salesforce Agentforce patterns.\n\n\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\nRetail Shelf Monitoring with YOLOv8\n\n\n\ncomputer-vision\n\ndeep-learning\n\nyolo\n\npython\n\n\n\nA computer vision system that detects products on retail shelves, estimates occupancy, and flags restock needs — built on YOLOv8 and the SKU110K dataset.\n\n\n\n\n\nApr 15, 2026\n\n\n\n\n\n\n\n20 Newsgroups NLP Pipeline\n\n\n\nnlp\n\nclassification\n\nclustering\n\npython\n\n\n\nA modular NLP pipeline combining supervised classification and LLM-labeled clustering for document classification and topic discovery.\n\n\n\n\n\nMar 1, 2026\n\n\n\n\n\n\n\nFinSightAI: Grounded Q&A over SEC Filings\n\n\n\nnlp\n\nrag\n\nllm\n\nfinance\n\n\n\nA retrieval-augmented generation pipeline for citation-backed Q&A over hundreds of 10-K filings across 50 S&P 500 companies and five years of data.\n\n\n\n\n\nMar 1, 2026\n\n\n\n\n\n\n\nA Conversational RAG Chatbot over NASA Publications\n\n\n\nnlp\n\nrag\n\nllm\n\nchatbot\n\n\n\nA domain-expert chatbot that answers questions about NASA missions from a corpus of technical publications, with hybrid retrieval, conversation memory, and source citations.\n\n\n\n\n\nFeb 10, 2026\n\n\n\n\n\n\n\nInside Sephora Reviews: What Drives a High Rating\n\n\n\nanalysis\n\neda\n\nbusiness-analytics\n\npython\n\n\n\nAnalyzing ~1M Sephora skincare reviews to separate genuinely high-performing products from ratings inflated by low review volume.\n\n\n\n\n\nDec 5, 2025\n\n\n\n\n\n\n\nUnderstanding Spotify User Segments\n\n\n\nanalysis\n\npython\n\nclustering\n\nsql\n\n\n\nClustering Spotify user behavior into segments to explain retention and engagement patterns from raw, messy interaction data.\n\n\n\n\n\nDec 1, 2025\n\n\n\n\n\n\n\nDetecting Suspicious & Fake Amazon Reviews\n\n\n\nnlp\n\nfraud-detection\n\npython\n\nclustering\n\n\n\nFraud detection on 500K+ Amazon reviews combining NLP sentiment features with clustering and classification.\n\n\n\n\n\nDec 1, 2025\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Welcome!",
+    "objectID": "posts/retail-shelf-monitoring/index.html",
+    "href": "posts/retail-shelf-monitoring/index.html",
+    "title": "Retail Shelf Monitoring with YOLOv8",
     "section": "",
-    "text": "This is your portfolio site. Start by editing this page and about.qmd to make it your own."
+    "text": "Most stores still check shelves by eye. Someone walks the aisle looking for low stock, empty gaps, and stockout risk, and that doesn’t scale or stay consistent across a chain. The question we took on: can a model look at a shelf photo and turn it into an inventory decision?"
   },
   {
-    "objectID": "index.html#next-steps",
-    "href": "index.html#next-steps",
-    "title": "Welcome!",
-    "section": "Next Steps",
-    "text": "Next Steps\n\nEdit about.qmd with your info\nCreate a project post in posts/\nPush to main and your site will auto-deploy"
+    "objectID": "posts/retail-shelf-monitoring/index.html#the-problem",
+    "href": "posts/retail-shelf-monitoring/index.html#the-problem",
+    "title": "Retail Shelf Monitoring with YOLOv8",
+    "section": "",
+    "text": "Most stores still check shelves by eye. Someone walks the aisle looking for low stock, empty gaps, and stockout risk, and that doesn’t scale or stay consistent across a chain. The question we took on: can a model look at a shelf photo and turn it into an inventory decision?"
   },
   {
-    "objectID": "my-first-project/index.html",
-    "href": "my-first-project/index.html",
-    "title": "Your Project Title",
-    "section": "",
-    "text": "This is a test example"
+    "objectID": "posts/retail-shelf-monitoring/index.html#my-approach",
+    "href": "posts/retail-shelf-monitoring/index.html#my-approach",
+    "title": "Retail Shelf Monitoring with YOLOv8",
+    "section": "My Approach",
+    "text": "My Approach\nI was the model lead on a four-person team. I owned YOLOv8 training, evaluation, and the inference pipeline — the part that turns a raw shelf image into product detections a downstream analytics layer can score.\nWe used a subset of the SKU110K dense retail dataset (a single product class), split into roughly 8,200 training images, 584 validation, and 2,920 test — with 429,411 labeled product instances in the test set alone. I trained YOLOv8n on an RTX 3070, then built two evaluation paths: monitoring during training on the validation set, and an independent script that scored the held-out test set so our reported numbers weren’t just the model grading its own homework.\nThe detections feed an analytics layer (built by teammates) that estimates shelf occupancy from bounding-box coverage and applies a business rule: under 40% occupancy flags “restock required,” 40–70% is “monitor,” above 70% is “healthy.” A Streamlit dashboard ties it together."
   },
   {
-    "objectID": "posts/2026-03-02-my-first-post.html",
-    "href": "posts/2026-03-02-my-first-post.html",
-    "title": "My first post",
+    "objectID": "posts/retail-shelf-monitoring/index.html#key-findings",
+    "href": "posts/retail-shelf-monitoring/index.html#key-findings",
+    "title": "Retail Shelf Monitoring with YOLOv8",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nOn the independent test set, the model held 88.8% precision, 82.1% recall, and 88.2% mAP50 — and, importantly, those numbers barely moved from the validation set (85.6% mAP50), which told us it was generalizing rather than overfitting the training split.\nmAP50-95 sat at 52.8%, the honest ceiling: the model is reliable at finding products but less precise on tight bounding-box overlap, which matters for dense shelves where items touch."
+  },
+  {
+    "objectID": "posts/retail-shelf-monitoring/index.html#reflections",
+    "href": "posts/retail-shelf-monitoring/index.html#reflections",
+    "title": "Retail Shelf Monitoring with YOLOv8",
+    "section": "Reflections",
+    "text": "Reflections\nThe most useful discipline here was keeping validation and test evaluation as separate scripts. In dense object detection it’s easy to report a number that looks great because it leaked from training. Building the independent test path first meant every metric above is one I’d defend to a skeptic. The honest limitation is real too: SKU110K has one product class, so this detects that there’s a product, not which brand — SKU-level classification would be the next build.\nView on GitHub"
+  },
+  {
+    "objectID": "posts/finsightai-sec-edgar/index.html",
+    "href": "posts/finsightai-sec-edgar/index.html",
+    "title": "FinSightAI: Grounded Q&A over SEC Filings",
     "section": "",
-    "text": "Welcome to my blog! This is the first post."
+    "text": "10-K filings are long, dense, and inconsistent in structure across companies and years. Keyword search over them misses semantic matches, and asking an LLM to answer financial questions without grounding invites hallucinated numbers, which is close to the worst possible failure mode for a finance-facing tool."
+  },
+  {
+    "objectID": "posts/finsightai-sec-edgar/index.html#the-problem",
+    "href": "posts/finsightai-sec-edgar/index.html#the-problem",
+    "title": "FinSightAI: Grounded Q&A over SEC Filings",
+    "section": "",
+    "text": "10-K filings are long, dense, and inconsistent in structure across companies and years. Keyword search over them misses semantic matches, and asking an LLM to answer financial questions without grounding invites hallucinated numbers, which is close to the worst possible failure mode for a finance-facing tool."
+  },
+  {
+    "objectID": "posts/finsightai-sec-edgar/index.html#my-approach",
+    "href": "posts/finsightai-sec-edgar/index.html#my-approach",
+    "title": "FinSightAI: Grounded Q&A over SEC Filings",
+    "section": "My Approach",
+    "text": "My Approach\nI built a retrieval-augmented generation pipeline to enable grounded question-answering over hundreds of SEC 10-K filings, using Sentence Transformers embeddings paired with FAISS for vector search, specifically to get semantic retrieval that keyword matching couldn’t reach.\nThe harder part was the chunking. I designed a section-aware retrieval and chunking pipeline using a 1,200-token sliding window with overlap, so that a chunk boundary wouldn’t split apart a table or a risk-factor paragraph in a way that lost meaning. That pipeline fed into Google’s Gemini LLM to generate citation-backed financial insights across 50 S&P 500 companies and five years of filings."
+  },
+  {
+    "objectID": "posts/finsightai-sec-edgar/index.html#key-findings",
+    "href": "posts/finsightai-sec-edgar/index.html#key-findings",
+    "title": "FinSightAI: Grounded Q&A over SEC Filings",
+    "section": "Key Findings",
+    "text": "Key Findings\n\nSection-aware chunking noticeably improved retrieval quality over naive fixed-length chunking, because filings have a predictable internal structure (Item 1A, Item 7, etc.) that a generic sliding window ignores.\nGrounding every generated answer in retrieved source chunks made the outputs citation-backed rather than free-floating, which was the actual point of the exercise: a financial answer without a traceable source isn’t usable."
+  },
+  {
+    "objectID": "posts/finsightai-sec-edgar/index.html#reflections",
+    "href": "posts/finsightai-sec-edgar/index.html#reflections",
+    "title": "FinSightAI: Grounded Q&A over SEC Filings",
+    "section": "Reflections",
+    "text": "Reflections\nThe interesting failure modes in RAG systems live in the retrieval layer, not the generation layer. Most of the debugging time on this project went into chunk boundaries and embedding quality, not prompt engineering — a pattern I’d expect to hold on any domain with structured, document-heavy source material.\nView on GitHub"
   }
 ]

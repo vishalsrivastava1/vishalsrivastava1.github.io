@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Welcome! – My Portfolio</title>
+<title>Vishal Srivastava</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -30,17 +36,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-afa37c5c79185640b9c231024f4fe5ea.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-83aa5822e090286d8de3d23d1c1fe98e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -68,12 +75,70 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-featured-projects .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-featured-projects'] = new List('listing-featured-projects', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -81,7 +146,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">My Portfolio</span>
+    <span class="navbar-title">Vishal Srivastava</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -100,7 +165,24 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./posts/index.html"> 
-<span class="menu-text">Posts</span></a>
+<span class="menu-text">Projects</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/vishal-srivastava-1954aa1aa/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/vishalsrivastava1"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:srivasv4@uci.edu"> <i class="bi bi-envelope" role="img">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -113,45 +195,358 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#next-steps" id="toc-next-steps" class="nav-link active" data-scroll-target="#next-steps">Next Steps</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Welcome!</h1>
+
+
+
+<section id="vishal-srivastava" class="level1 hero">
+<h1>Vishal Srivastava</h1>
+<p><span class="hero-sub">Data Scientist / Analyst · MS Business Analytics, UC Irvine</span></p>
+<p>I turn messy data into decisions people can trust. Currently finishing my MS in Business Analytics at UC Irvine’s Merage School of Business, coming off a capstone with Hyundai Capital America that won Best Capstone Project. I work across the full path: cleaning and structuring data, building and validating models, and making the results legible to the people who have to act on them.</p>
+<p><a href="#featured-projects" class="btn btn-primary">View Projects</a> &nbsp; <a href="Vishal_Srivastava_Resume.pdf" class="btn btn-outline-secondary">Résumé</a> &nbsp; <a href="https://www.linkedin.com/in/vishal-srivastava-1954aa1aa/" class="btn btn-outline-secondary">LinkedIn</a> &nbsp; <a href="https://github.com/vishalsrivastava1" class="btn btn-outline-secondary">GitHub</a></p>
+</section>
+<section id="education" class="level2">
+<h2 class="anchored" data-anchor-id="education">Education</h2>
+<div class="resume-entry">
+<p><strong>University of California, Irvine</strong> — The Paul Merage School of Business <span class="resume-date">Aug 2026</span> MS, Business Analytics · GPA 3.78 · Merage Scholarship Machine Learning &amp; Deep Learning, Natural Language Processing, Statistics for Data Science, Management Science Analytics, Customer &amp; Social Analytics, Big Data Management, Supply Chain Analytics</p>
+</div>
+<div class="resume-entry">
+<p><strong>Birla Institute of Technology, Mesra</strong> <span class="resume-date">Jun 2021</span> BE, Mechanical Engineering</p>
+</div>
+</section>
+<section id="experience" class="level2">
+<h2 class="anchored" data-anchor-id="experience">Experience</h2>
+<div class="resume-entry">
+<p><strong>Student Data Scientist</strong> — Hyundai Capital America (MSBA Capstone) <span class="resume-date">Jan – Jun 2026</span></p>
+<p>Validated an agentic AI decision system for Fleet-as-a-Service dealer allocation, benchmarking three optimization methods across 5,000 vehicles each and testing the human-in-the-loop application end to end before handoff. Team won Best Capstone Project. <a href="./posts/zotlogic-faas/index.html">Full write-up →</a></p>
+</div>
+<div class="resume-entry">
+<p><strong>Manager, Operation &amp; Maintenance</strong> — Tata Steel UISL <span class="resume-date">Jul 2022 – Jan 2023</span></p>
+<p>Analyzed performance data across 20+ mechanical systems to identify failure trends, implementing a data-driven maintenance strategy that cut unplanned downtime by 20%. Applied Root Cause Analysis and FMEA to diagnostic data to mitigate critical failure points during large-scale installations. Promoted from Graduate Trainee (Oct 2021 – Jun 2022).</p>
+</div>
+</section>
+<section id="skills" class="level2">
+<h2 class="anchored" data-anchor-id="skills">Skills</h2>
+<div class="skills-grid">
+<dl>
+<dt><strong>Programming</strong></dt>
+<dd>
+Python (Pandas, NumPy, Scikit-Learn), SQL, PostgreSQL, R
+</dd>
+<dt><strong>ML &amp; Statistics</strong></dt>
+<dd>
+Machine Learning, Deep Learning, Statistical Modeling, A/B Testing, Clustering, Classification
+</dd>
+<dt><strong>NLP &amp; Generative AI</strong></dt>
+<dd>
+NLP, Retrieval-Augmented Generation, Sentence Transformers, FAISS, Hugging Face, PyTorch, TensorFlow, Prompt Design, LLMs
+</dd>
+<dt><strong>Visualization &amp; BI</strong></dt>
+<dd>
+Tableau, Power BI, Matplotlib, Seaborn, Streamlit
+</dd>
+<dt><strong>Data &amp; Cloud</strong></dt>
+<dd>
+AWS Bedrock, Snowflake, Vector Search, Big Data Systems
+</dd>
+<dt><strong>Tools</strong></dt>
+<dd>
+Git, Jupyter, Excel, Postman
+</dd>
+</dl>
+</div>
+</section>
+<section id="featured-projects" class="level2">
+<h2 class="anchored" data-anchor-id="featured-projects">Featured Projects</h2>
+<div id="listing-featured-projects" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="Y2Fwc3RvbmUlMkNhZ2VudGljLWFpJTJDb3B0aW1pemF0aW9uJTJDYXdz" data-listing-date-sort="1780358400000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="543">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/zotlogic-faas/index.html" class="no-external">ZotLogic: Agentic AI for Fleet Allocation</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2Fwc3RvbmU='); return false;">capstone</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('YWdlbnRpYy1haQ=='); return false;">agentic-ai</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('b3B0aW1pemF0aW9u'); return false;">optimization</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('YXdz'); return false;">aws</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/zotlogic-faas/index.html" class="no-external">
+<p>A capstone with Hyundai Capital America — an agentic AI decision system for Fleet-as-a-Service dealer assignment, built on AWS Bedrock with an ILP optimization engine underneath. Won Best Capstone Project.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/zotlogic-faas/index.html" class="no-external">
+<div class="listing-date">
+Jun 2, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="bmxwJTJDY2xhc3NpZmljYXRpb24lMkNzdHJlYW1saXQlMkNkYXRhdGhvbg==" data-listing-date-sort="1779667200000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="409">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/tweeti-datathon/index.html" class="no-external">Tweeti: Predicting Emojis from Tweet Text</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('bmxw'); return false;">nlp</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xhc3NpZmljYXRpb24='); return false;">classification</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c3RyZWFtbGl0'); return false;">streamlit</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YXRob24='); return false;">datathon</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/tweeti-datathon/index.html" class="no-external">
+<p>An end-to-end NLP system that predicts emojis from tweet text across 10 classes. Won the People’s Choice Award at UCI Datathon 2026.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/tweeti-datathon/index.html" class="no-external">
+<div class="listing-date">
+May 25, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="YWdlbnRpYy1haSUyQ3N0cmVhbWxpdCUyQ3Byb2R1Y3QlMkNhdXRvbWF0aW9u" data-listing-date-sort="1777593600000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="233">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/agentforce-triage/index.html" class="no-external">Agentforce-Inspired Customer Support Triage Assistant</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('YWdlbnRpYy1haQ=='); return false;">agentic-ai</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c3RyZWFtbGl0'); return false;">streamlit</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJvZHVjdA=='); return false;">product</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('YXV0b21hdGlvbg=='); return false;">automation</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/agentforce-triage/index.html" class="no-external">
+<p>A prototype support-triage workflow that classifies cases, recommends knowledge articles, and flags escalations — modeled on Salesforce Agentforce patterns.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/agentforce-triage/index.html" class="no-external">
+<div class="listing-date">
+May 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="Y29tcHV0ZXItdmlzaW9uJTJDZGVlcC1sZWFybmluZyUyQ3lvbG8lMkNweXRob24=" data-listing-date-sort="1776211200000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="339">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/retail-shelf-monitoring/index.html" class="no-external">Retail Shelf Monitoring with YOLOv8</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y29tcHV0ZXItdmlzaW9u'); return false;">computer-vision</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZGVlcC1sZWFybmluZw=='); return false;">deep-learning</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('eW9sbw=='); return false;">yolo</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/retail-shelf-monitoring/index.html" class="no-external">
+<p>A computer vision system that detects products on retail shelves, estimates occupancy, and flags restock needs — built on YOLOv8 and the SKU110K dataset.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/retail-shelf-monitoring/index.html" class="no-external">
+<div class="listing-date">
+Apr 15, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="bmxwJTJDY2xhc3NpZmljYXRpb24lMkNjbHVzdGVyaW5nJTJDcHl0aG9u" data-listing-date-sort="1772323200000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="218">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/20-newsgroups-nlp/index.html" class="no-external">20 Newsgroups NLP Pipeline</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('bmxw'); return false;">nlp</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xhc3NpZmljYXRpb24='); return false;">classification</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2x1c3RlcmluZw=='); return false;">clustering</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/20-newsgroups-nlp/index.html" class="no-external">
+<p>A modular NLP pipeline combining supervised classification and LLM-labeled clustering for document classification and topic discovery.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/20-newsgroups-nlp/index.html" class="no-external">
+<div class="listing-date">
+Mar 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="bmxwJTJDcmFnJTJDbGxtJTJDZmluYW5jZQ==" data-listing-date-sort="1772323200000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="248">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/finsightai-sec-edgar/index.html" class="no-external">FinSightAI: Grounded Q&amp;A over SEC Filings</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('bmxw'); return false;">nlp</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cmFn'); return false;">rag</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bGxt'); return false;">llm</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZmluYW5jZQ=='); return false;">finance</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/finsightai-sec-edgar/index.html" class="no-external">
+<p>A retrieval-augmented generation pipeline for citation-backed Q&amp;A over hundreds of 10-K filings across 50 S&amp;P 500 companies and five years of data.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/finsightai-sec-edgar/index.html" class="no-external">
+<div class="listing-date">
+Mar 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="6" data-categories="bmxwJTJDcmFnJTJDbGxtJTJDY2hhdGJvdA==" data-listing-date-sort="1770681600000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="299">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/rag-nasa-chatbot/index.html" class="no-external">A Conversational RAG Chatbot over NASA Publications</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('bmxw'); return false;">nlp</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cmFn'); return false;">rag</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bGxt'); return false;">llm</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2hhdGJvdA=='); return false;">chatbot</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/rag-nasa-chatbot/index.html" class="no-external">
+<p>A domain-expert chatbot that answers questions about NASA missions from a corpus of technical publications, with hybrid retrieval, conversation memory, and source citations.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/rag-nasa-chatbot/index.html" class="no-external">
+<div class="listing-date">
+Feb 10, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="7" data-categories="YW5hbHlzaXMlMkNlZGElMkNidXNpbmVzcy1hbmFseXRpY3MlMkNweXRob24=" data-listing-date-sort="1764892800000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="317">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/sephora-reviews/index.html" class="no-external">Inside Sephora Reviews: What Drives a High Rating</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('YW5hbHlzaXM='); return false;">analysis</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZWRh'); return false;">eda</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('YnVzaW5lc3MtYW5hbHl0aWNz'); return false;">business-analytics</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/sephora-reviews/index.html" class="no-external">
+<p>Analyzing ~1M Sephora skincare reviews to separate genuinely high-performing products from ratings inflated by low review volume.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/sephora-reviews/index.html" class="no-external">
+<div class="listing-date">
+Dec 5, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="8" data-categories="bmxwJTJDZnJhdWQtZGV0ZWN0aW9uJTJDcHl0aG9uJTJDY2x1c3RlcmluZw==" data-listing-date-sort="1764547200000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="180">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/fake-review-detection/index.html" class="no-external">Detecting Suspicious &amp; Fake Amazon Reviews</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('bmxw'); return false;">nlp</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZnJhdWQtZGV0ZWN0aW9u'); return false;">fraud-detection</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2x1c3RlcmluZw=='); return false;">clustering</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/fake-review-detection/index.html" class="no-external">
+<p>Fraud detection on 500K+ Amazon reviews combining NLP sentiment features with clustering and classification.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/fake-review-detection/index.html" class="no-external">
+<div class="listing-date">
+Dec 1, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="9" data-categories="YW5hbHlzaXMlMkNweXRob24lMkNjbHVzdGVyaW5nJTJDc3Fs" data-listing-date-sort="1764547200000" data-listing-file-modified-sort="1785829015758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="267">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/spotify-user-segments/index.html" class="no-external">Understanding Spotify User Segments</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('YW5hbHlzaXM='); return false;">analysis</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2x1c3RlcmluZw=='); return false;">clustering</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c3Fs'); return false;">sql</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/spotify-user-segments/index.html" class="no-external">
+<p>Clustering Spotify user behavior into segments to explain retention and engagement patterns from raw, messy interaction data.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/spotify-user-segments/index.html" class="no-external">
+<div class="listing-date">
+Dec 1, 2025
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
 </div>
 
-
-
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<p>This is your portfolio site. Start by editing this page and <code>about.qmd</code> to make it your own.</p>
-<section id="next-steps" class="level2">
-<h2 class="anchored" data-anchor-id="next-steps">Next Steps</h2>
-<ul>
-<li>Edit <code>about.qmd</code> with your info</li>
-<li>Create a project post in <code>posts/</code></li>
-<li>Push to <code>main</code> and your site will auto-deploy</li>
-</ul>
 
 
 </section>
@@ -558,6 +953,32 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Vishal Srivastava</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/vishal-srivastava-1954aa1aa/">
+      <i class="bi bi-linkedin" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/vishalsrivastava1">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 

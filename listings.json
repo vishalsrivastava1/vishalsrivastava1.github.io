@@ -1,8 +1,32 @@
 [
   {
+    "listing": "/index.html",
+    "items": [
+      "/posts/zotlogic-faas/index.html",
+      "/posts/tweeti-datathon/index.html",
+      "/posts/agentforce-triage/index.html",
+      "/posts/retail-shelf-monitoring/index.html",
+      "/posts/20-newsgroups-nlp/index.html",
+      "/posts/finsightai-sec-edgar/index.html",
+      "/posts/rag-nasa-chatbot/index.html",
+      "/posts/sephora-reviews/index.html",
+      "/posts/fake-review-detection/index.html",
+      "/posts/spotify-user-segments/index.html"
+    ]
+  },
+  {
     "listing": "/posts/index.html",
     "items": [
-      "/posts/2026-03-02-my-first-post.html"
+      "/posts/zotlogic-faas/index.html",
+      "/posts/tweeti-datathon/index.html",
+      "/posts/agentforce-triage/index.html",
+      "/posts/retail-shelf-monitoring/index.html",
+      "/posts/20-newsgroups-nlp/index.html",
+      "/posts/finsightai-sec-edgar/index.html",
+      "/posts/rag-nasa-chatbot/index.html",
+      "/posts/sephora-reviews/index.html",
+      "/posts/spotify-user-segments/index.html",
+      "/posts/fake-review-detection/index.html"
     ]
   }
 ]
