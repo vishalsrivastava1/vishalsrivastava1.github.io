@@ -20,14 +20,15 @@ I turn messy data into decisions people can trust. Currently finishing my MS in 
 ## Education
 
 ::: {.resume-entry}
-**University of California, Irvine** — The Paul Merage School of Business [Aug 2026]{.resume-date}
+**University of California, Irvine** — Paul Merage School of Business [Aug 2026]{.resume-date}
 MS, Business Analytics · GPA 3.78 · Merage Scholarship
-Machine Learning & Deep Learning, Natural Language Processing, Statistics for Data Science, Management Science Analytics, Customer & Social Analytics, Big Data Management, Supply Chain Analytics
+[Machine Learning & Deep Learning · Natural Language Processing · Statistics for Data Science · Management Science Analytics · Customer & Social Analytics · Big Data Management · Supply Chain Analytics]{.resume-coursework}
 :::
 
 ::: {.resume-entry}
-**Birla Institute of Technology, Mesra** [Jun 2021]{.resume-date}
-BE, Mechanical Engineering
+**Birla Institute of Technology, Mesra** — Ranchi, India [Jun 2021]{.resume-date}
+BE, Mechanical Engineering · First Class with Distinction
+[Co-author, peer-reviewed paper on FEM vibration analysis — *Reports in Mechanical Engineering*, 2022. [View paper →](https://www.rme-journal.org/index.php/asd/article/view/74)]{.resume-coursework}
 :::
 
 ## Experience
@@ -39,9 +40,16 @@ Validated an agentic AI decision system for Fleet-as-a-Service dealer allocation
 :::
 
 ::: {.resume-entry}
-**Manager, Operation & Maintenance** — Tata Steel UISL [Jul 2022 – Jan 2023]{.resume-date}
+**Manager, Operation & Maintenance** — Tata Steel UISL [Jul 2022 – Jan 2023]{.resume-date}\
+**Graduate Trainee** — Tata Steel UISL [Oct 2021 – Jun 2022]{.resume-date}
 
-Analyzed performance data across 20+ mechanical systems to identify failure trends, implementing a data-driven maintenance strategy that cut unplanned downtime by 20%. Applied Root Cause Analysis and FMEA to diagnostic data to mitigate critical failure points during large-scale installations. Promoted from Graduate Trainee (Oct 2021 – Jun 2022).
+Analyzed performance data across 20+ mechanical systems to identify failure trends, implementing a data-driven maintenance strategy that cut unplanned downtime by 20%. Applied Root Cause Analysis and FMEA to diagnostic data to mitigate critical failure points during large-scale installations.
+:::
+
+::: {.resume-entry}
+**Vocational Trainee** — Diesel Locomotive Works [Jun 2019 – Jul 2019]{.resume-date}
+
+Analyzed workflows across Heat Treatment, Light Machine, Heavy Welding, and Heavy Machine Shops, supporting production of 40+ locomotive components, and drafted a report documenting the findings.
 :::
 
 ## Skills
