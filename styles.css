@@ -306,3 +306,53 @@ pre, code {
   content: "\25B8  ";
   color: var(--amber);
 }
+
+/* Sub-role line under a main experience entry (e.g. prior title before promotion) */
+.resume-subrole {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.4rem;
+}
+
+/* When an entry has two stacked bold role lines (e.g. promotion at same company),
+   give each its own line height so the right-floated dates don't collide */
+.resume-entry p strong {
+  line-height: 1.9;
+}
+
+/* ============================================================
+   Education / experience entry cleanup — no more collisions
+   ============================================================ */
+
+/* Give each entry's paragraph room and stop the floated date from
+   overlapping a long, wrapping title line */
+.resume-entry p {
+  overflow: hidden;      /* contains the floated date cleanly */
+  line-height: 1.7;
+  margin-bottom: 0.35rem;
+}
+
+.resume-entry p strong {
+  line-height: 2;
+}
+
+/* The date sits on its own, right-aligned, never crowding the title */
+.resume-date {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  font-weight: 400;
+  white-space: nowrap;
+  margin-left: 1rem;
+}
+
+/* Coursework as a quiet, smaller line separated from the degree line */
+.resume-coursework {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  margin-top: 0.15rem;
+}
